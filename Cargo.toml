@@ -16,7 +16,7 @@ include = [
 
 
 [dependencies.bevy]
-version = "0.17.2"
+version = "0.17.0"
 default-features = false
 # default features minus "bevy_audio" and "vorbis"
 features = [
